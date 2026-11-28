@@ -1,3 +1,4 @@
+OLD <<<<
 # Contributing to GuardEx
 
 Thank you for considering contributing to GuardEx! This document provides guidelines for contributing to the project.
@@ -97,3 +98,9 @@ If you discover a security vulnerability, **do NOT open a public issue**. Please
 ## License
 
 By contributing to GuardEx, you agree that your contributions will be licensed under the [Apache License 2.0](LICENSE).
+
+## Continuous Integration
+
+- All pull requests must pass the CI workflow defined in `.github/workflows/ci.yml`.
+- The CI runs unit tests, type checking, and linting on multiple Python versions.
+- Ensure your changes do not introduce new test failures before merging.
